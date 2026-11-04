@@ -174,7 +174,6 @@ A huge thank you to our little :star2: who is the inspiration behind this reposi
 - [![PayPal][badge_paypal]][paypal-donations-dxdc] **PayPal**
 - **Venmo**
   ![Venmo QR Code](/images/venmo.png?raw=true "Venmo QR Code")
-- **Bitcoin**: `33sT6xw3tZWAdP2oL4ygbH5TVpVMfk9VW7`
 
 [badge_paypal]: https://img.shields.io/badge/Donate-PayPal-blue.svg
 [paypal-donations-dxdc]: https://paypal.me/ddcaspi
